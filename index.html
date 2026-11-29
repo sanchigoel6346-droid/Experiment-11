@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optimized Website</title>
+    <link rel="stylesheet" href="style.min.css">
+    <script src="script.min.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Optimized Image Gallery</h1>
+        <p>Experiment 11 - Website Performance Optimization</p>
+    </header>
+
+    <main>
+        <div class="gallery">
+
+            <div class="card">
+                <img src="photo1.jpg" alt="Nature View"
+                     loading="lazy" width="600" height="400">
+                <h3>Nature</h3>
+            </div>
+
+            <div class="card">
+                <img src="photo2.jpg" alt="Mountain View"
+                     loading="lazy" width="600" height="400">
+                <h3>Mountains</h3>
+            </div>
+
+            <div class="card">
+                <img src="photo3.jpg" alt="Forest View"
+                     loading="lazy" width="600" height="400">
+                <h3>Forest</h3>
+            </div>
+
+        </div>
+
+        <button id="checkButton">Check Optimization</button>
+        <p id="result"></p>
+    </main>
+
+    <footer>
+        Browser Caching | Minification | Lazy Loading
+    </footer>
+
+</body>
+</html>
